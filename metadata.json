@@ -1,0 +1,8 @@
+{
+  "name": "Dress Me",
+  "description": "Premium AI Virtual Try-On and Fit Analysis Engine.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
